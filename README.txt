@@ -1,4 +1,4 @@
-GINOSKO VENTURES LIMITED WEBSITE
+GINOSKO VENTURES WEBSITE
 
 Pages: index.html (home), about.html, design.html, branding.html, printing.html, out-of-home.html, event-management.html, our-team.html, contact.html
 Folders: css/style.css (all styles), js/script.js (contact and quote form), images/ (logo-1.png, logo-2.png, team photos)
